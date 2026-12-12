@@ -18,10 +18,20 @@
 
 ## 目录
 
+- [AI app builders & agents](#ai-app-builders--agents)
 - [AI工具收录导航](#AI工具收录导航)
 - [AI模型接口资源](#AI模型接口资源)
 - [AI学习资料资源](#AI学习资料资源)
 - [AI新闻趋势聚合](#AI新闻趋势聚合)
+
+
+
+
+## AI app builders & agents
+
+| 名称 | 描述 | DR | MV |
+|------|------|------|------|
+| [Taskade Genesis](https://www.taskade.com) · [GitHub](https://github.com/taskade/taskade) | Prompt-to-app builder that generates and hosts web apps (CRM, client portals, invoices, booking). Taskade EVE is the workspace agent with memory and automations. Publish apps, use custom domains, and let clients sign in. |  |  |
 
 
 
