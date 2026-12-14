@@ -207,6 +207,7 @@
 | [Siliconflow](https://siliconflow.cn/) | 国产开源AI模型训练和部署平台 |
 | [fal.ai](https://fal.ai/) | AI模型接口资源 |
 | [mystic.ai](https://mystic.ai/) | AI模型接口资源 |
+- [SoftSky · 全球 AI & 云全免费资源雷达](https://wool.softsky.site/?sort=new) - 实时聚合全球 6,172+ 条有效免费 AI 大模型 API、免绑卡额度、免费生图生视频、永久免费 VPS/GPU 与域名资源，每 10 分钟自动巡检去重。
 
 
 
