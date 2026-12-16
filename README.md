@@ -241,5 +241,6 @@
 | [MIT Technology Review](https://www.technologyreview.com/) | 麻省理工学院科技评论，提供最新的科技新闻和趋势 |
 | [Synced Global AI](https://syncedreview.com/) | 全球AI新闻和趋势平台 |
 | [a16z](https://a16z.com/) | 知名风险投资公司a16z的博客，提供AI领域的最新动态和见解 |
+| [AI Trends Radar](https://aitrendsradar.com/) | 每周用 X、GitHub、Hacker News、维基百科和下载量数据，衡量哪些 AI 工具、模型和概念的关注度增长最快 |
 
 - [Expify - Ultimate AI Tools Directory](https://www.expify.ai) - [GitHub](https://github.com/kherona/expify.ai)
