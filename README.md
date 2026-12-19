@@ -198,6 +198,7 @@
 | 名称 | 描述 |
 |------|------|
 | [Openrouter](https://openrouter.ai/) | 提供多种AI模型API接口的统一平台 |
+| [MixAI](https://imixai.xyz/) | 提供 GPT、Claude、Gemini 等模型的 API，可按模型查请求格式和分组价格，按量付费 |
 | [Openart](https://openart.ai/) | AI生成艺术作品的创作和分享平台 |
 | [Replicate](https://replicate.com/) | 云端AI模型部署和运行服务平台 |
 | [huggingface](https://huggingface.co/) | 提供多种AI模型API接口的统一平台 |
