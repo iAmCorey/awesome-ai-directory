@@ -190,6 +190,7 @@
 | [Xnavi AI](https://xnavi.ai/) | AI导航和工具推荐平台 |  | 219 |
 | [aiex.me](https://aiex.me/) | AI工具交流和分享平台 |  |  |
 | [AiMatch.pro](https://aimatch.pro) | 提交你的 AI 工具即可获高权重 dofollow 外链、每月约 500+ 精准 AI 访客，并带来提升转化的信任徽章 |  | 500 |
+| [Tools Hub](https://tools-hub.sweetai.work) | AI与软件工具目录，按分类浏览、对比与推荐指南，附免费远程MCP接口 |  |  |  
 
 
 
@@ -207,6 +208,7 @@
 | [Siliconflow](https://siliconflow.cn/) | 国产开源AI模型训练和部署平台 |
 | [fal.ai](https://fal.ai/) | AI模型接口资源 |
 | [mystic.ai](https://mystic.ai/) | AI模型接口资源 |
+| [FreeLLM Guide](https://freellm-guide.sweetai.work) | 对比209家免费LLM API的额度、限速、绑卡要求与商用条款，数据对照官方页面核实 |
 
 
 
