@@ -207,6 +207,7 @@
 | [Siliconflow](https://siliconflow.cn/) | 国产开源AI模型训练和部署平台 |
 | [fal.ai](https://fal.ai/) | AI模型接口资源 |
 | [mystic.ai](https://mystic.ai/) | AI模型接口资源 |
+| [AIPlan.info](https://aiplan.info/zh) | 164 款官方 LLM API 实时单价与成本估算、全球 AI 订阅地区价对照及免费零落盘 API 防掺假检测工具 |
 
 
 
