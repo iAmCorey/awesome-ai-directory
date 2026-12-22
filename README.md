@@ -156,6 +156,7 @@
 | [Postmake](https://postmake.io) | 产品制作工具和资源目录 | 31 | 6700 |
 | [SaaSHub](https://www.saashub.com) | SaaS产品和工具中心 | 71 | 455800 |
 | [StartupBuffer](https://startupbuffer.com) | 创业资源和工具缓冲区 | 39 | 27800 |
+| [Tool Index](https://toolindex.net) | 精选AI工具、SaaS和开发者软件目录 | 71 |  |
 | [Toolify](https://www.toolify.ai) | AI工具发现和推荐平台 | 64 | 2500000 |
 | [Switbai](https://switbai.com/) | AI工具切换和比较平台 | 42 | 154 |
 | [AIPEDIAHUB](https://aipediahub.com) | AI百科知识中心 | 8 | 1100 |
