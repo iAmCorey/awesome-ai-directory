@@ -207,6 +207,7 @@
 | [Siliconflow](https://siliconflow.cn/) | 国产开源AI模型训练和部署平台 |
 | [fal.ai](https://fal.ai/) | AI模型接口资源 |
 | [mystic.ai](https://mystic.ai/) | AI模型接口资源 |
+| [AI算力站 TokenFind](https://tokenfind.cn/) | AI API 免费额度与价格对比导航，收录 330+ 平台的免费额度、API 价格与教程，对比后直达官网领取 |
 
 
 
