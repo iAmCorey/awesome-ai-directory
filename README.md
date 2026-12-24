@@ -190,6 +190,7 @@
 | [Xnavi AI](https://xnavi.ai/) | AI导航和工具推荐平台 |  | 219 |
 | [aiex.me](https://aiex.me/) | AI工具交流和分享平台 |  |  |
 | [AiMatch.pro](https://aimatch.pro) | 提交你的 AI 工具即可获高权重 dofollow 外链、每月约 500+ 精准 AI 访客，并带来提升转化的信任徽章 |  | 500 |
+| [LynxFlow](https://www.lynxflow.co/) | 人工精选 410 款中英双语 AI 工具导航，每日自动巡检链接、开放 JSON API、零付费墙 |  |  |
 
 
 
@@ -241,5 +242,6 @@
 | [MIT Technology Review](https://www.technologyreview.com/) | 麻省理工学院科技评论，提供最新的科技新闻和趋势 |
 | [Synced Global AI](https://syncedreview.com/) | 全球AI新闻和趋势平台 |
 | [a16z](https://a16z.com/) | 知名风险投资公司a16z的博客，提供AI领域的最新动态和见解 |
+| [Lynx 的技术博客](https://blog.lynxflow.co/) | 中英双语 AI 快讯与 140 篇原创深度研究博客（支持 50 篇精简 RSS） |  |  |
 
 - [Expify - Ultimate AI Tools Directory](https://www.expify.ai) - [GitHub](https://github.com/kherona/expify.ai)
