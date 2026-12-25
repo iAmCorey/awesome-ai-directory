@@ -30,6 +30,7 @@
 | 名称 | 描述 | DR | MV |
 |------|------|------|------|
 | [Magicbox](https://magicbox.tools) | AI工具和资源的聚合平台 | 71 | 6000 |
+| [AI Jet](https://aijet.cc) | 精选AI工具导航站，支持免费收录（24–72小时审核）与Pro即时上架，自带流量统计 | 59 |  |
 | [AI Best Tools](https://aibest.tools/) | 精选AI工具目录 | 46 | 6000 |
 | [Best AI Tools Directory](https://www.bestaitoolsforthat.com/) | 精选AI工具目录 | 31 |  |
 | [SaaS AI Tools](https://saasaitools.com) | SaaS和AI工具的综合目录 | 57 | 14300 |
