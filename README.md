@@ -194,6 +194,8 @@
 
 
 
+| [MCPMails Open Directory](https://mcpmails.com/directory) | 免费开源的 MCP 服务器、Agent Skills 与 HTTP x402 API 目录（支持 JSON/RSS/llms.txt 与零认证 MCP 接口） |  |  |
+
 ## AI模型接口资源
 | 名称 | 描述 |
 |------|------|
