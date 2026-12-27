@@ -166,6 +166,7 @@
 | [The Tool Bus](https://www.thetoolbus.ai/ai-tools) | AI工具巴士导航平台 | 25 | 7500 |
 | [Opentools](https://opentools.ai/) | 开放AI工具和资源平台 | 26 | 148100 |
 | [Uneed Best](https://www.uneed.best/) | 你需要的最佳工具推荐 | 45 | 49600 |
+| [RankInPublic](https://rankinpublic.xyz/) | 独立开发者与 SaaS/AI 产品发布排行榜，支持免登录 Agent API (`/api/agent/submit`) | 55 |  |
 | [AI Toolhouse](https://www.aitoolhouse.com/) | AI工具仓库和导航 | 25 | 7500 |
 | [Woy AI](https://woy.ai/) | AI工具发现和推荐平台 | 71 | 174500 |
 | [ToolNest](https://toolnest.ai/) | AI工具巢穴和资源中心 | 39 | 4598 |
