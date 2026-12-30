@@ -207,6 +207,7 @@
 | [Siliconflow](https://siliconflow.cn/) | 国产开源AI模型训练和部署平台 |
 | [fal.ai](https://fal.ai/) | AI模型接口资源 |
 | [mystic.ai](https://mystic.ai/) | AI模型接口资源 |
+| [Seb AI](https://sebaioffical.lovable.app) | Free AI chat with free models S1 Mini/S1/S1 Pro/S2/Coder/S3 and premium S4/S4.1, no sign-up needed, API with tools and reasoning supported, models trained by Seb AI Inc. |
 
 
 
