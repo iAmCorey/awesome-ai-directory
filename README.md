@@ -207,6 +207,7 @@
 | [Siliconflow](https://siliconflow.cn/) | 国产开源AI模型训练和部署平台 |
 | [fal.ai](https://fal.ai/) | AI模型接口资源 |
 | [mystic.ai](https://mystic.ai/) | AI模型接口资源 |
+| [SuperToken](https://supertoken.id/) | 面向印尼开发者的预付费多模型 AI API，一个 key 调用当前目录 20 个模型，兼容 OpenAI 与 Anthropic 接口，支持 QRIS 付款 |
 
 
 
