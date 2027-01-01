@@ -225,6 +225,7 @@
 | [Khan Academy](https://www.khanacademy.org/) | 免费在线教育平台，提供AI相关课程 |
 | [edX](https://www.edx.org/) | 免费在线教育平台，提供AI相关课程 |
 | [OpenAI Learning Research](https://openai.com/research/) | OpenAI提供的免费在线学习资源 |
+| [DSH Explore](https://dshapp.ai/templates) | 通过小游戏、3D 场景和物理实验学习写 AI 提示词，每个模板附有检验结果的操作步骤 |
 
 
 
