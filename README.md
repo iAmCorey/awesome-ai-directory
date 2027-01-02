@@ -91,6 +91,7 @@
 | [Launched](https://launched.io) | 新发布的AI工具和产品展示平台 | 39 |  |
 | [Ben's Bites](https://news.bensbites.co) | AI新闻和工具更新通讯 | 40 |  |
 | [NoCodeList](https://nocodelist.co) | 无代码工具和AI资源列表 | 43 |  |
+| [NorGamer](https://norgamer.com/) | AI 编程网页游戏聚合站，收录 3900+ 款 AI 小游戏，支持中英文、在线试玩预览与 MCP 投稿 |  |  |
 | [SaaSworthy](https://www.saasworthy.com) | SaaS和AI工具评估平台 | 73 | 366900 |
 | [StartupBase](https://startupbase.io) | 创业公司和工具数据库 | 52 | 8600 |
 | [Startup Stash](https://startupstash.com) | 创业资源和工具目录 | 67 | 158700 |
